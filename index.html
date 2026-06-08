@@ -1,0 +1,33 @@
+<!DOCTYPE html>
+<html lang="hr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Interaktivna Mapa Kvarta</title>
+    <!-- Učitavanje Google Fonta -->
+    <link rel="preconnect" href="https://googleapis.com">
+    <link rel="preconnect" href="https://gstatic.com" crossorigin>
+    <link href="https://googleapis.com" rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <header class="app-header">
+        <div class="header-card">
+            <h1>Interaktivna Mapa Kvarta</h1>
+            <p>Istražite lokacije klikom na svjetloplave točke i pogledajte videozapise</p>
+        </div>
+    </header>
+
+    <main class="map-wrapper">
+        <div class="map-container">
+            <!-- Interaktivne točke -->
+            <div class="tocka" style="top: 35%; left: 65.5%;" onclick="otvoriSadrzaj('video1')"></div>
+            <div class="tocka" style="top: 26%; left: 26%;" onclick="otvoriSadrzaj('video3')"></div>
+            <div class="tocka" style="top: 85%; left: 79.5%;" onclick="otvoriSadrzaj('video2')"></div>
+        </div>
+    </main>
+
+    <script src="script.js"></script>
+</body>
+</html>
