@@ -1,8 +1,8 @@
 // Popis linkova za tvoje videozapise
 const linkovi = {
-    'video1': 'https://artkvart.hr/',
-    'video2': 'https://www.youtube.com/watch?v=1vQCBf3tddw',
-    'video3': 'https://www.youtube.com/watch?v=E7U1njBlZZY'
+    'video1': 'https://www.youtube.com/watch?v=1vQCBf3tddw',
+    'video2': 'https://www.youtube.com/watch?v=E7U1njBlZZY',
+    'video3': 'https://artkvart.hr/'
 };
 
 function otvoriSadrzaj(id) {
